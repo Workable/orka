@@ -71,7 +71,7 @@
     "qs": "^6.17.1",
     "rabbit-queue": "^5.13.0",
     "redis": "^6.1.0",
-    "sanitize-html": "^2.18.1",
+    "sanitize-html": "^2.18.2",
     "source-map-support": "^0.5.16",
     "tsconfig-paths": "^4.2.0"
   },
